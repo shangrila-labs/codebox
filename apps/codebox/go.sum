@@ -64,10 +64,10 @@ github.com/nicksnyder/go-i18n/v2 v2.7.0 h1:oiVQUmuCeNggvm/fUVb6/R0aP82BDVphZnmVH
 github.com/nicksnyder/go-i18n/v2 v2.7.0/go.mod h1:ZMYiWg8ndQSGNk4zbzbyJjrrVjQjuQ8pERFrnBik+c8=
 github.com/rivo/uniseg v0.4.8-0.20261110175422-3a370411ca06 h1:e3d0GqpC//2tTV8c43tVSNmUS/NaR0JUXyqigUuc6Co=
 github.com/rivo/uniseg v0.4.8-0.20261110175422-3a370411ca06/go.mod h1:f2N4/YqLrDrVp5TT4AefKt4trMkR5vN6+yaqpJBUerQ=
-github.com/superradcompany/microsandbox/sdk/go v0.8.4 h1:QIHVxyLWH2KJdK/5Y2mXSxjzaMvIqOnruDnLSm9d5Eo=
-github.com/superradcompany/microsandbox/sdk/go v0.8.4/go.mod h1:KUIzwHFySj5kj5GK4KBAedLtOfGM+07pe6r6ZflfZEg=
-github.com/superradcompany/microsandbox/sdk/go/core v0.8.4 h1:M7ca9lRyKKKYu7qt+YOV7QEVPgUqf7edyarv43dJ18E=
-github.com/superradcompany/microsandbox/sdk/go/core v0.8.4/go.mod h1:UqeGW1GYxxMR/M2b+R+C54jkloA5/JiV6A8PPMUcuE4=
+github.com/superradcompany/microsandbox/sdk/go v0.8.5 h1:SFU/FSPnM3+xWxnxqGS+VRQSXrs7nJs7iYAeZEGf2jI=
+github.com/superradcompany/microsandbox/sdk/go v0.8.5/go.mod h1:w3bgh1eV0jHbg+5nxLYLpP1/iynlN7s2HWQPUgq7tXU=
+github.com/superradcompany/microsandbox/sdk/go/core v0.8.5 h1:kccqiDUGtiGTqLF7VB8J/dONokYEwd+eJRIuReoyQNQ=
+github.com/superradcompany/microsandbox/sdk/go/core v0.8.5/go.mod h1:UqeGW1GYxxMR/M2b+R+C54jkloA5/JiV6A8PPMUcuE4=
 github.com/xo/terminfo v1.0.0 h1:2ZpYzqWzyyytjk3TP6aJVDhkMAkc99/1xKQdA3TDTBY=
 github.com/xo/terminfo v1.0.0/go.mod h1:RbqR21r5mrJuqunuUZ/Dhy/avygyECGrLceyNeo4LiM=
 go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=

@@ -29,8 +29,8 @@ import (
 // is untrusted by design. A local mirror is deliberately not kept, because it
 // would not add any guarantee.
 const (
-	msbRuntimeVersion     = "0.8.4"
-	msbRuntimeReleaseURL  = "https://github.com/superradcompany/microsandbox/releases/download/v0.8.4"
+	msbRuntimeVersion     = "0.8.5"
+	msbRuntimeReleaseURL  = "https://github.com/superradcompany/microsandbox/releases/download/v0.8.5"
 	msbRuntimeHTTPTimeout = 5 * time.Minute
 	msbRuntimeMaxArchive  = 128 << 20
 	msbRuntimeMaxFile     = 64 << 20
@@ -63,14 +63,14 @@ func msbRuntimeArtifactFor(goos, goarch string) (msbRuntimeArtifact, error) {
 	switch goos + "/" + goarch {
 	case "darwin/arm64":
 		artifact = msbRuntimeArtifact{
-			sha256:     "2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569",
+			sha256:     "5dc0644162ea8793f9e6e37c5162315d7b727f0adbf4019147f7734d191fdbe9",
 			msbName:    "msb",
 			libName:    "libkrunfw.5.dylib",
 			libSymlink: [][2]string{{"libkrunfw.dylib", "libkrunfw.5.dylib"}},
 		}
 	case "linux/arm64":
 		artifact = msbRuntimeArtifact{
-			sha256:  "f5fde4a34c49e47aa4261787aab103fcb091023eec2c8992afb1bf8f36918472",
+			sha256:  "ecdaee4176898c22770769d346ad8710eb9b0b68afd643df1bd6a29b1cea281d",
 			msbName: "msb",
 			libName: "libkrunfw.so.5.6.1",
 			libSymlink: [][2]string{
@@ -80,7 +80,7 @@ func msbRuntimeArtifactFor(goos, goarch string) (msbRuntimeArtifact, error) {
 		}
 	case "linux/amd64":
 		artifact = msbRuntimeArtifact{
-			sha256:  "1061fdaff3012ce365ba9bbaf2efeb065d2f0eb9666e4e91253412f9b18533c0",
+			sha256:  "2c1148cdc22d158a12e825fa597dda43234cce50d86134ed1f6d6ab23f630a2b",
 			msbName: "msb",
 			libName: "libkrunfw.so.5.6.1",
 			libSymlink: [][2]string{
@@ -90,13 +90,13 @@ func msbRuntimeArtifactFor(goos, goarch string) (msbRuntimeArtifact, error) {
 		}
 	case "windows/arm64":
 		artifact = msbRuntimeArtifact{
-			sha256:  "90feb0799ad8e7fb39a071b35038bb47d58408662de93551b35b783dbfb59d2f",
+			sha256:  "86afddcae2e1532bd66c33ef4edf7a0502659714ae4052bab85d9eadc60d478e",
 			msbName: "msb.exe",
 			libName: "libkrunfw.dll",
 		}
 	case "windows/amd64":
 		artifact = msbRuntimeArtifact{
-			sha256:  "96acdfb649e0ded0d0bef100e458fe18932debd34c290246a8598fa2a12ccdf8",
+			sha256:  "3bb2a14098c31b83be35ba91c95d59c411d0ddb0e6e62939183122d6c6957ac2",
 			msbName: "msb.exe",
 			libName: "libkrunfw.dll",
 		}

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Download only project-pinned official darwin/arm64 runtime, verify before extract."""
 import hashlib, os, pathlib, subprocess, sys, tarfile
-VERSION='0.8.4'
+VERSION='0.8.5'
 URL=f'https://github.com/superradcompany/microsandbox/releases/download/v{VERSION}/microsandbox-darwin-aarch64.tar.gz'
-SHA='2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569'
+SHA='5dc0644162ea8793f9e6e37c5162315d7b727f0adbf4019147f7734d191fdbe9'
 def install(directory):
     root=pathlib.Path(directory);root.mkdir(mode=0o700)
     archive=root/'official.tar.gz'
