@@ -46,11 +46,11 @@ func TestMSBRuntimeArtifacts(t *testing.T) {
 		name         string
 		sha256       string
 	}{
-		{"darwin", "arm64", "microsandbox-darwin-aarch64.tar.gz", "2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569"},
-		{"linux", "arm64", "microsandbox-linux-aarch64.tar.gz", "f5fde4a34c49e47aa4261787aab103fcb091023eec2c8992afb1bf8f36918472"},
-		{"linux", "amd64", "microsandbox-linux-x86_64.tar.gz", "1061fdaff3012ce365ba9bbaf2efeb065d2f0eb9666e4e91253412f9b18533c0"},
-		{"windows", "arm64", "microsandbox-windows-aarch64.tar.gz", "90feb0799ad8e7fb39a071b35038bb47d58408662de93551b35b783dbfb59d2f"},
-		{"windows", "amd64", "microsandbox-windows-x86_64.tar.gz", "96acdfb649e0ded0d0bef100e458fe18932debd34c290246a8598fa2a12ccdf8"},
+		{"darwin", "arm64", "microsandbox-darwin-aarch64.tar.gz", "1956b5435c507b37953a03042d4ef9b82a9874a7016432a893552cd927f8a37f"},
+		{"linux", "arm64", "microsandbox-linux-aarch64.tar.gz", "32df073f60645ba4be28b10beac30b47b6ea2d1511d42064efc9a49cdf7ead6d"},
+		{"linux", "amd64", "microsandbox-linux-x86_64.tar.gz", "7a7b6914f58bc0806585b128ce99b26088b2572a42be87531ef4424281b42572"},
+		{"windows", "arm64", "microsandbox-windows-aarch64.tar.gz", "27e16fb0a6f434d9bd0276e36664c506d5d783709b307105caafd75a065dd4ed"},
+		{"windows", "amd64", "microsandbox-windows-x86_64.tar.gz", "a8504e2559896920c86908d69eb03c5ebb853cd7ea66cee9dbbec083b595752e"},
 	}
 	for _, test := range tests {
 		t.Run(test.goos+"-"+test.goarch, func(t *testing.T) {

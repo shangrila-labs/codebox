@@ -23,8 +23,8 @@ import (
 
 var source = os.Getenv("CODEBOX_QUALIFICATION_SOURCE")
 
-const runtimeVersion = "0.8.4"
-const archiveSHA = "2fb3b4ef8f7b5564f9558f2e93a647f3aee23ed20eb63558717bd0509ee8f569"
+const runtimeVersion = "0.8.7"
+const archiveSHA = "1956b5435c507b37953a03042d4ef9b82a9874a7016432a893552cd927f8a37f"
 const markerA = "__CODEBOX_SECRET_a01__"
 const markerB = "__CODEBOX_SECRET_b02__"
 const markerC = "__CODEBOX_SECRET_c03__"
