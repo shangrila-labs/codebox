@@ -10,7 +10,7 @@ import (
 )
 
 // OpenCodeVersion is the managed v2 CLI release (npm package @opencode/cli).
-const OpenCodeVersion = "2.5.1"
+const OpenCodeVersion = "2.6.6"
 
 var (
 	guestPrepScript        = mustAsset("guest-prep.sh")
